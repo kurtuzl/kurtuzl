@@ -1,141 +1,108 @@
-<div align="center">
+<p align="center">
+  <img src="profile-banner.svg" alt="Kurt Uzl | Web and Mobile Application Development" width="100%">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07131C,35:123B43,68:9B4D42,100:07131C&height=230&section=header&text=KURT%20UZL&fontSize=64&fontColor=F5F1E9&fontAlignY=39&desc=WEB%20%26%20MOBILE%20APPLICATION%20DEVELOPER&descSize=15&descAlignY=61&descColor=7DE3D1&animation=fadeIn" width="100%" alt="Kurt Uzl cinematic coastal neon banner">
+<h1 align="center">Hey, I'm Kurt Uzl Alpuerto! 👋</h1>
 
-<br>
-
-<a href="https://github.com/kurtuzl">
-  <img src="https://img.shields.io/badge/GITHUB-0B141B?style=for-the-badge&logo=github&logoColor=7DE3D1" alt="GitHub">
-</a>
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LINKEDIN-0B141B?style=for-the-badge&logo=linkedin&logoColor=7DE3D1" alt="LinkedIn">
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/EMAIL-0B141B?style=for-the-badge&logo=gmail&logoColor=F0A27B" alt="Email">
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/BASED_IN-PHILIPPINES-0B141B?style=flat-square&labelColor=17323A&color=7DE3D1" alt="Based in Philippines">
-<img src="https://img.shields.io/badge/FOCUS-WEB_%26_MOBILE-0B141B?style=flat-square&labelColor=17323A&color=F0A27B" alt="Focus web and mobile">
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-0B141B?style=flat-square&labelColor=17323A&color=E8C77A" alt="Always learning">
-
-### Building useful digital experiences with curiosity and purpose.
-
-</div>
+<p align="center">
+  I'm an IT student who enjoys turning ideas into real applications.<br>
+  I like experimenting with technologies, solving problems, and learning something new with every project.
+</p>
 
 ---
 
-## ABOUT
+## 🧰 Skills & Tech Stack
 
-I'm a **BSIT student** focused on web and mobile application development. I enjoy turning ideas into practical applications, working through technical challenges, and learning by building real projects.
+**Frontend**
 
-<table>
-  <tr>
-    <td><strong>FIELD</strong></td>
-    <td>Information Technology</td>
-  </tr>
-  <tr>
-    <td><strong>FOCUS</strong></td>
-    <td>Web Development · Mobile Development</td>
-  </tr>
-  <tr>
-    <td><strong>INTERESTS</strong></td>
-    <td>Application Development · UI · Emerging Technology</td>
-  </tr>
-  <tr>
-    <td><strong>APPROACH</strong></td>
-    <td>Plan · Build · Test · Improve</td>
-  </tr>
-</table>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=222222)
+
+**Mobile Development**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## SELECTED WORK
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/FEATURED_PROJECT-7DE3D1?style=flat-square&labelColor=0B141B" alt="Featured project">
-      <h3>Sow2Track</h3>
-      <p><strong>Web &amp; Mobile Application for Sow Gestation Tracking</strong></p>
-      <p>A farm management application designed to help small-scale pig farmers monitor sow gestation, health assessments, and caretaker tasks.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-0B141B?style=flat-square&logo=react&logoColor=7DE3D1" alt="React">
-        <img src="https://img.shields.io/badge/Flutter-0B141B?style=flat-square&logo=flutter&logoColor=7DE3D1" alt="Flutter">
-        <img src="https://img.shields.io/badge/Node.js-0B141B?style=flat-square&logo=nodedotjs&logoColor=7DE3D1" alt="Node.js">
-        <img src="https://img.shields.io/badge/PostgreSQL-0B141B?style=flat-square&logo=postgresql&logoColor=7DE3D1" alt="PostgreSQL">
+      <h3 align="center">Sow2Track</h3>
+      <p align="center">
+        A web and mobile application for sow gestation tracking, designed to help small-scale pig farmers monitor pregnancy progress and farm tasks.
       </p>
-      <a href="YOUR_SOW2TRACK_REPOSITORY_LINK"><strong>EXPLORE PROJECT ↗</strong></a>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+      </p>
+      <p align="center">
+        <a href="https://github.com/kurtuzl/Sow2Track">View Repository</a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/PROJECT-IN_PROGRESS?style=flat-square&labelColor=0B141B&color=F0A27B" alt="Project in progress">
-      <h3>Notara</h3>
-      <p><strong>Notes Application</strong></p>
-      <p>A notes application concept focused on making it simple to capture, organize, and manage notes.</p>
-      <p><em>Add the confirmed technologies used in this project.</em></p>
-      <a href="YOUR_NOTARA_REPOSITORY_LINK"><strong>EXPLORE PROJECT ↗</strong></a>
+      <h3 align="center">Notara</h3>
+      <p align="center">
+        A notes application focused on organizing and managing notes.
+      </p>
+      <p align="center">
+        <em>Technology stack and repository link to be added.</em>
+      </p>
     </td>
   </tr>
 </table>
 
 ---
 
-## TECHNOLOGIES
+## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kurtuzl&show_icons=true&hide_border=true&bg_color=101820&title_color=54D6D0&icon_color=54D6D0&text_color=E8F1F5&rank_icon=github" alt="Kurt's GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurtuzl&layout=compact&hide_border=true&bg_color=101820&title_color=54D6D0&text_color=E8F1F5" alt="Kurt's top languages">
+</p>
 
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React and Tailwind CSS">
-
-**BACKEND & DATABASE**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,firebase&theme=dark" alt="Node.js, Express, PostgreSQL and Firebase">
-
-**MOBILE & DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,git,github,figma,vscode&theme=dark" alt="Flutter, Dart, Git, GitHub, Figma and VS Code">
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kurtuzl&hide_border=true&background=101820&ring=54D6D0&fire=54D6D0&currStreakLabel=54D6D0&sideLabels=E8F1F5&dates=9AAAB5&currStreakNum=E8F1F5&sideNums=E8F1F5" alt="Kurt's GitHub contribution streak">
+</p>
 
 ---
 
-## GITHUB OVERVIEW
+## 🤝 Connect with Me
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/kurtuzl">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/REPLACE_WITH_YOUR_LINKEDIN/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:REPLACE_WITH_YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <!-- Add your portfolio link when it is ready. -->
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kurtuzl&show_icons=true&hide_border=true&bg_color=0B141B&title_color=7DE3D1&icon_color=F0A27B&text_color=E8EDF0&rank_icon=github" alt="GitHub statistics">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurtuzl&layout=compact&hide_border=true&bg_color=0B141B&title_color=7DE3D1&text_color=E8EDF0" alt="Most used languages">
-
-<br>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=kurtuzl&hide_border=true&background=0B141B&ring=7DE3D1&fire=F0A27B&currStreakLabel=7DE3D1&sideLabels=E8EDF0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AAAB0" alt="GitHub contribution streak">
-
-</div>
-
----
-
-## GET IN TOUCH
-
-<div align="center">
-
-I'm always interested in connecting with other developers, sharing ideas, and learning about new opportunities.
-
-<a href="https://github.com/kurtuzl">
-  <img src="https://img.shields.io/badge/GITHUB-0B141B?style=for-the-badge&logo=github&logoColor=7DE3D1" alt="GitHub">
-</a>
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LINKEDIN-0B141B?style=for-the-badge&logo=linkedin&logoColor=7DE3D1" alt="LinkedIn">
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/EMAIL-0B141B?style=for-the-badge&logo=gmail&logoColor=F0A27B" alt="Email">
-</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07131C,35:123B43,68:9B4D42,100:07131C&height=120&section=footer" width="100%" alt="Cinematic coastal neon footer">
-
-<sub>© KURT UZL · DESIGNED TO BUILD, LEARN, AND CREATE.</sub>
-
-</div>
+<p align="center">
+  <sub>Learning, building, and improving one project at a time.</sub>
+</p>
