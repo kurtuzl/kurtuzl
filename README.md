@@ -1,126 +1,94 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:25104A,70:007C91,100:090014&height=190&section=header&text=KURT%20UZL&fontSize=52&fontColor=E9D7FF&animation=fadeIn&fontAlignY=38&desc=WEB%20%2F%20MOBILE%20DEVELOPER&descSize=15&descAlignY=60&descColor=67F8FF" width="100%" alt="Cyberpunk header">
-
-### `> SYSTEM ONLINE_` &nbsp; <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00E5FF?style=flat-square&labelColor=160D2B" alt="Status">
+# Kurt Uzl
 
 **BSIT Student · Web & Mobile Application Development**
 
-*Building useful digital experiences, one project at a time.*
+I build practical applications, explore new technologies, and keep learning by creating.
 
-[![GitHub](https://img.shields.io/badge/GitHub-090014?style=for-the-badge&logo=github&logoColor=E9D7FF)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-090014?style=for-the-badge&logo=gmail&logoColor=FF4FD8)](mailto:YOUR_EMAIL@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/kurtuzl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
 
 </div>
 
 ---
 
-## `01 / ABOUT ME`
+## About
 
-```text
-NAME       : Kurt Uzl
-ROLE       : BSIT Student
-FOCUS      : Web Development / Mobile Development
-CURRENTLY  : Learning, building, and improving
-LOCATION   : Philippines
-```
+I'm a Bachelor of Science in Information Technology student focused on web and mobile application development. I enjoy turning ideas into useful digital tools, learning new technologies, and improving through hands-on projects.
 
-I'm an Information Technology student interested in developing web and mobile applications. I enjoy exploring new technologies, solving problems, and turning ideas into practical applications.
+- 🎓 **Field:** Information Technology
+- 💻 **Interests:** Web development and mobile applications
+- 🛠️ **Currently working on:** Personal and academic development projects
+- 🌱 **Learning mindset:** Build, test, improve, repeat
 
----
+## Selected Projects
 
-## `02 / FEATURED PROJECTS`
+### Sow2Track
+**Web and Mobile Application for Sow Gestation Tracking**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A farm management application that helps small-scale pig farmers monitor sow gestation, health assessments, and caretaker tasks.
 
-### 🐷 Sow2Track
+`React` `Flutter` `Node.js` `Express.js` `PostgreSQL`
 
-**Web & Mobile Application for Sow Gestation Tracking**
+[View repository](YOUR_SOW2TRACK_REPOSITORY_LINK)
 
-A farm management application designed to help small-scale pig farmers monitor sow gestation, health assessments, and caretaker tasks.
-
-`React` `Flutter` `Node.js` `PostgreSQL`
-
-[↗ VIEW PROJECT](YOUR_SOW2TRACK_REPOSITORY_LINK)
-
-</td>
-<td width="50%" valign="top">
-
-### 📝 Notara
-
+### Notara
 **Notes Application**
 
-A notes application concept focused on helping users organize and manage their notes.
+A notes application concept for organizing and managing personal notes.
 
-`ADD YOUR TECHNOLOGIES`
+`ADD_TECHNOLOGIES`
 
-[↗ VIEW PROJECT](YOUR_NOTARA_REPOSITORY_LINK)
+[View repository](YOUR_NOTARA_REPOSITORY_LINK)
 
-</td>
-</tr>
-</table>
+## Tech Stack
 
----
+**Frontend**
 
-## `03 / TECH ARSENAL`
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Express.js](https://img.shields.io/badge/Express.js-18181B?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Firebase](https://img.shields.io/badge/Firebase-18181B?style=flat-square&logo=firebase&logoColor=FFCA28)
+
+**Mobile & Tools**
+
+![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=54C5F8)
+![Dart](https://img.shields.io/badge/Dart-18181B?style=flat-square&logo=dart&logoColor=54C5F8)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=F24E1E)
+
+## GitHub
 
 <div align="center">
 
-**FRONTEND**
-
-![HTML5](https://img.shields.io/badge/HTML5-151020?style=for-the-badge&logo=html5&logoColor=FF6B35)
-![CSS3](https://img.shields.io/badge/CSS3-151020?style=for-the-badge&logo=css3&logoColor=38BDF8)
-![JavaScript](https://img.shields.io/badge/JavaScript-151020?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-151020?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-151020?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-
-**BACKEND & DATABASE**
-
-![Node.js](https://img.shields.io/badge/Node.js-151020?style=for-the-badge&logo=nodedotjs&logoColor=68A063)
-![Express](https://img.shields.io/badge/Express-151020?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151020?style=for-the-badge&logo=postgresql&logoColor=6495ED)
-![Firebase](https://img.shields.io/badge/Firebase-151020?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-
-**MOBILE & TOOLS**
-
-![Flutter](https://img.shields.io/badge/Flutter-151020?style=for-the-badge&logo=flutter&logoColor=54C5F8)
-![Dart](https://img.shields.io/badge/Dart-151020?style=for-the-badge&logo=dart&logoColor=54C5F8)
-![Git](https://img.shields.io/badge/Git-151020?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-151020?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![Figma](https://img.shields.io/badge/Figma-151020?style=for-the-badge&logo=figma&logoColor=F24E1E)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kurtuzl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=8B949E&text_color=C9D1D9" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurtuzl&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=C9D1D9" alt="Most used languages">
 
 </div>
 
----
+## Connect
 
-## `04 / GITHUB METRICS`
+I'm open to connecting with fellow developers, learning from others, and discussing interesting projects.
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=090014&title_color=FF4FD8&icon_color=00E5FF&text_color=E9D7FF&ring_color=00E5FF" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=090014&title_color=FF4FD8&text_color=E9D7FF" alt="Top languages">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=090014&ring=FF4FD8&fire=00E5FF&currStreakLabel=E9D7FF&sideLabels=E9D7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AAE" alt="GitHub contribution streak">
-
-</div>
+- **GitHub:** [@kurtuzl](https://github.com/kurtuzl)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **Email:** [YOUR_EMAIL@example.com](mailto:YOUR_EMAIL@example.com)
 
 ---
 
-## `05 / CONNECT`
-
 <div align="center">
 
-**HAVE A PROJECT OR IDEA? LET'S CONNECT.**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-090014?style=for-the-badge&logo=github&logoColor=E9D7FF)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-090014?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/EMAIL-090014?style=for-the-badge&logo=gmail&logoColor=FF4FD8)](mailto:YOUR_EMAIL@example.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:25104A,70:007C91,100:090014&height=110&section=footer" width="100%" alt="Cyberpunk footer">
-
-<sub>© 2026 KURT UZL · SYSTEM STATUS: ONLINE</sub>
+*Thanks for stopping by.*
 
 </div>
