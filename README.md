@@ -2,6 +2,16 @@
   <img src="kurtuzl-banner.svg" alt="Kurt Uzl Alpuerto | Web and Mobile Developer" width="100%">
 </p>
 
+## About Me
+
+I'm a Web and Mobile Developer who enjoys turning ideas into practical applications. I like exploring technologies, solving problems, and continuously improving my development skills.
+
+## Education
+
+**Bachelor of Science in Information Technology**  
+Web and Mobile Application Development  
+Manuel S. Enverga University Foundation
+
 ## Skills & Tech Stack
 
 **Frontend**
@@ -37,5 +47,22 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **Sow2Track** | Web and mobile application for sow gestation tracking. | React · Flutter · Node.js · Express.js · PostgreSQL |
+| **Sow2Track** | Web and mobile application for sow gestation tracking, designed for small-scale pig farmers. | React · Flutter · Node.js · Express.js · PostgreSQL |
 | **Notara** | A notes application for creating and managing notes. | To be added |
+
+---
+
+## Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-15191E?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn">
+  </a>
+  <a href="mailto:YOUR-GMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-15191E?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail">
+  </a>
+</p>
+
+<p align="center">
+  <img src="bottom-banner.svg" alt="Build, Learn, Create" width="100%">
+</p>
