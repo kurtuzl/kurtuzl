@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A0F,35:003B49,70:075B45,100:050A0F&height=190&section=header&text=KURT%20UZL&fontSize=52&fontColor=E8FCFF&animation=fadeIn&fontAlignY=38&desc=WEB%20%2F%20MOBILE%20DEVELOPER&descSize=15&descAlignY=60&descColor=67F8FF" width="100%" alt="Cyberpunk header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:25104A,70:007C91,100:090014&height=190&section=header&text=KURT%20UZL&fontSize=52&fontColor=E9D7FF&animation=fadeIn&fontAlignY=38&desc=WEB%20%2F%20MOBILE%20DEVELOPER&descSize=15&descAlignY=60&descColor=67F8FF" width="100%" alt="Cyberpunk header">
 
-### `> SYSTEM ONLINE_` &nbsp; <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00E5FF?style=flat-square&labelColor=101820" alt="Status">
+### `> SYSTEM ONLINE_` &nbsp; <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00E5FF?style=flat-square&labelColor=160D2B" alt="Status">
 
 **BSIT Student · Web & Mobile Application Development**
 
 *Building useful digital experiences, one project at a time.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-050A0F?style=for-the-badge&logo=github&logoColor=E8FCFF)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-050A0F?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-050A0F?style=for-the-badge&logo=gmail&logoColor=B6FF00)](mailto:YOUR_EMAIL@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-090014?style=for-the-badge&logo=github&logoColor=E9D7FF)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-090014?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/Email-090014?style=for-the-badge&logo=gmail&logoColor=FF4FD8)](mailto:YOUR_EMAIL@example.com)
 
 </div>
 
@@ -71,7 +71,7 @@ A notes application concept focused on helping users organize and manage their n
 
 **FRONTEND**
 
-![HTML5](https://img.shields.io/badge/HTML5-151020?style=for-the-badge&logo=html5&logoColor=FF7A30)
+![HTML5](https://img.shields.io/badge/HTML5-151020?style=for-the-badge&logo=html5&logoColor=FF6B35)
 ![CSS3](https://img.shields.io/badge/CSS3-151020?style=for-the-badge&logo=css3&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-151020?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-151020?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -100,10 +100,10 @@ A notes application concept focused on helping users organize and manage their n
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=050A0F&title_color=B6FF00&icon_color=00E5FF&text_color=E8FCFF&ring_color=B6FF00" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=050A0F&title_color=B6FF00&text_color=E8FCFF" alt="Top languages">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=090014&title_color=FF4FD8&icon_color=00E5FF&text_color=E9D7FF&ring_color=00E5FF" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=090014&title_color=FF4FD8&text_color=E9D7FF" alt="Top languages">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=050A0F&ring=B6FF00&fire=00E5FF&currStreakLabel=E8FCFF&sideLabels=E8FCFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8FA7AD" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=090014&ring=FF4FD8&fire=00E5FF&currStreakLabel=E9D7FF&sideLabels=E9D7FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AAE" alt="GitHub contribution streak">
 
 </div>
 
@@ -115,11 +115,11 @@ A notes application concept focused on helping users organize and manage their n
 
 **HAVE A PROJECT OR IDEA? LET'S CONNECT.**
 
-[![GitHub](https://img.shields.io/badge/GITHUB-050A0F?style=for-the-badge&logo=github&logoColor=E8FCFF)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-050A0F?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/EMAIL-050A0F?style=for-the-badge&logo=gmail&logoColor=B6FF00)](mailto:YOUR_EMAIL@example.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-090014?style=for-the-badge&logo=github&logoColor=E9D7FF)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-090014?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](YOUR_LINKEDIN_URL)
+[![Email](https://img.shields.io/badge/EMAIL-090014?style=for-the-badge&logo=gmail&logoColor=FF4FD8)](mailto:YOUR_EMAIL@example.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A0F,35:003B49,70:075B45,100:050A0F&height=110&section=footer" width="100%" alt="Cyberpunk footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:25104A,70:007C91,100:090014&height=110&section=footer" width="100%" alt="Cyberpunk footer">
 
 <sub>© 2026 KURT UZL · SYSTEM STATUS: ONLINE</sub>
 
