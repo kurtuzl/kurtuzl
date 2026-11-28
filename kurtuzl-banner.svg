@@ -1,54 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">Kurt Uzl Alpuerto | Software Developer</title>
-  <desc id="desc">Minimal professional black banner with widely spaced uppercase typography and subtle teal curves.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080B0E"/>
-      <stop offset="0.58" stop-color="#10171C"/>
-      <stop offset="1" stop-color="#070B0F"/>
-    </linearGradient>
-    <radialGradient id="tealGlow" cx="88%" cy="70%" r="48%">
-      <stop offset="0" stop-color="#087E89" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#087E89" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#14717B" stop-opacity=".18"/>
-      <stop offset=".72" stop-color="#22C6D2" stop-opacity=".95"/>
-      <stop offset="1" stop-color="#22C6D2" stop-opacity=".35"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="1200" height="260" fill="url(#background)"/>
-  <rect width="1200" height="260" fill="url(#tealGlow)"/>
-
-  <!-- Subtle abstract curves on the right -->
-  <path d="M720 260 C850 170 930 120 1200 105" fill="none" stroke="#1A4149" stroke-width="1.2" opacity=".7"/>
-  <path d="M900 260 C1000 170 1070 80 1200 42" fill="none" stroke="url(#curve)" stroke-width="2"/>
-  <path d="M1010 260 C1080 180 1130 115 1200 85" fill="none" stroke="#17616A" stroke-width="1" opacity=".5"/>
-
-  <!-- Monogram -->
-  <path d="M91 72 V183 L178 72" fill="none" stroke="#F1F4F6" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M132 137 L184 190" fill="none" stroke="#9CA8B0" stroke-width="9" stroke-linecap="square"/>
-
-  <!-- Divider -->
-  <line x1="225" y1="61" x2="225" y2="199" stroke="#84939C" stroke-width="1.5" opacity=".8"/>
-
-  <!-- Name and role -->
-  <text x="270" y="116"
-        fill="#F3F5F7"
-        font-family="Montserrat, Arial, Helvetica, sans-serif"
-        font-size="38"
-        font-weight="600"
-        letter-spacing="9"
-        textLength="690"
-        lengthAdjust="spacingAndGlyphs">KURT UZL ALPUERTO</text>
-
-  <text x="272" y="163"
-        fill="#91A2AD"
-        font-family="Montserrat, Arial, Helvetica, sans-serif"
-        font-size="21"
-        font-weight="500"
-        letter-spacing="8"
-        textLength="430"
-        lengthAdjust="spacingAndGlyphs">WEB &amp; MOBILE DEVELOPER</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#000000"/>
+  <g stroke="#333333" stroke-width="1" fill="none">
+    <path d="M0 250 L250 0"/>
+    <path d="M950 300 L1200 50"/>
+    <path d="M0 270 H1200"/>
+    <path d="M0 30 H1200"/>
+    <circle cx="1050" cy="90" r="100"/>
+    <circle cx="1050" cy="90" r="75"/>
+  </g>
+  <g fill="#FFFFFF">
+    <text x="90" y="125" font-family="Arial, sans-serif" font-size="52" font-weight="bold" letter-spacing="2">KURT UZL ALPUERTO</text>
+    <text x="93" y="170" font-family="Arial, sans-serif" font-size="22" letter-spacing="5" fill="#BDBDBD">WEB &amp; MOBILE DEVELOPER</text>
+    <rect x="93" y="200" width="65" height="3" fill="#FFFFFF"/>
+    <text x="93" y="235" font-family="Arial, sans-serif" font-size="15" letter-spacing="2" fill="#888888">BUILDING IDEAS INTO APPLICATIONS.</text>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.8">
+    <path d="M1000 75 L1030 105 L1000 135"/>
+    <path d="M1060 75 L1090 105 L1060 135"/>
+  </g>
+  <text x="1100" y="265" text-anchor="end" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#777777">PORTFOLIO / 2026</text>
 </svg>
