@@ -6,6 +6,17 @@
 
 I'm a Web and Mobile Developer who enjoys turning ideas into practical applications. I like exploring technologies, solving problems, and continuously improving my development skills.
 
+## Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn">
+  </a>
+  <a href="mailto:YOUR-GMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Gmail">
+  </a>
+</p>
+
 ## Education
 
 **Bachelor of Science in Information Technology**  
@@ -16,30 +27,30 @@ Manuel S. Enverga University Foundation
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-15191E?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-15191E?style=flat-square&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-15191E?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-15191E?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-15191E?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=FFFFFF)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=FFFFFF)
 
 **Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-15191E?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express.js](https://img.shields.io/badge/Express.js-15191E?style=flat-square&logo=express&logoColor=FFFFFF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15191E?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Firebase](https://img.shields.io/badge/Firebase-15191E?style=flat-square&logo=firebase&logoColor=FFCA28)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=FFFFFF)
+![Firebase](https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=FFFFFF)
 
 **Mobile Development**
 
-![Flutter](https://img.shields.io/badge/Flutter-15191E?style=flat-square&logo=flutter&logoColor=54C5F8)
-![Dart](https://img.shields.io/badge/Dart-15191E?style=flat-square&logo=dart&logoColor=0175C2)
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=FFFFFF)
+![Dart](https://img.shields.io/badge/Dart-000000?style=flat-square&logo=dart&logoColor=FFFFFF)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-15191E?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-15191E?style=flat-square&logo=github&logoColor=FFFFFF)
-![Figma](https://img.shields.io/badge/Figma-15191E?style=flat-square&logo=figma&logoColor=F24E1E)
-![VS Code](https://img.shields.io/badge/VS_Code-15191E?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=FFFFFF)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=FFFFFF)
+![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-000000?style=flat-square&logo=visualstudiocode&logoColor=FFFFFF)
 
 ---
 
@@ -51,17 +62,6 @@ Manuel S. Enverga University Foundation
 | **Notara** | A notes application for creating and managing notes. | To be added |
 
 ---
-
-## Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-15191E?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn">
-  </a>
-  <a href="mailto:YOUR-GMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-15191E?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail">
-  </a>
-</p>
 
 <p align="center">
   <img src="bottom-banner.svg" alt="Build, Learn, Create" width="100%">
