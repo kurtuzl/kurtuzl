@@ -1,9 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-labelledby="bottomTitle bottomDesc">
+  <title id="bottomTitle">Build. Learn. Create.</title>
+  <desc id="bottomDesc">A monochrome animated closing banner with a softly glowing title and moving underline.</desc>
   <rect width="1200" height="160" fill="#000000"/>
-  <g stroke="#444444" stroke-width="1">
-    <path d="M0 25 H1200"/>
-    <path d="M0 135 H1200"/>
-  </g>
-  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="7" fill="#FFFFFF">BUILD. LEARN. CREATE.</text>
-  <text x="600" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="4" fill="#888888">ALWAYS IMPROVING.</text>
+
+  <path d="M0 24H1200 M0 136H1200" stroke="#3B3B3B" stroke-width="1"/>
+  <path d="M45 24H180 M1020 136H1155" stroke="#777777" stroke-width="1" opacity="0.7"/>
+
+  <text x="600" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="7" fill="#FFFFFF">
+    BUILD. LEARN. CREATE.
+    <animate attributeName="opacity" values="0.72;1;1;0.72" dur="5s" repeatCount="indefinite"/>
+  </text>
+
+  <path d="M390 91H810" stroke="#333333" stroke-width="1"/>
+  <path d="M390 91H390" stroke="#FFFFFF" stroke-width="2">
+    <animate attributeName="d" values="M390 91H390;M390 91H810;M390 91H810;M390 91H390" keyTimes="0;0.28;0.78;1" dur="6s" repeatCount="indefinite"/>
+  </path>
+
+  <text x="600" y="119" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4" fill="#888888">ALWAYS IMPROVING.</text>
+
+  <circle cx="350" cy="91" r="2.5" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="850" cy="91" r="2.5" fill="#FFFFFF">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
 </svg>
