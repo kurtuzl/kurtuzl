@@ -83,6 +83,7 @@
 <img align="left" src="projects/bottom.svg" alt="" width="100%">
 </p>
 <br clear="all">
+<br>
 
 <p align="center">
   <img src="bottom-banner.svg" alt="Build, Test, Improve" width="100%">
