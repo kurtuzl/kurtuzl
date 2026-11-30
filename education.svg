@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img" aria-labelledby="title desc">
+<title id="title">Education</title>
+<desc id="desc">Bachelor of Science in Information Technology, specializing in Web and Mobile Application Development, at Manuel S. Enverga University Foundation.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#111d27"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1e303b" stroke-width="1" opacity=".45"/></pattern>
+  <clipPath id="cmd"><rect x="40" y="60" height="30" width="0"><animate attributeName="width" from="0" to="260" begin="0.3s" dur="0.8s" fill="freeze"/></rect></clipPath>
+  <style>
+    text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .muted{fill:#9aabb8}.white{fill:#f2f6f8}.teal{fill:#64d8c9}
+    .row{opacity:0;animation:in .5s ease-out forwards}
+    .r1{animation-delay:1.3s}.r2{animation-delay:1.7s}.r3{animation-delay:2.1s}.r4{animation-delay:2.6s}
+    .cursor{animation:in .01s 2.6s forwards,blink 1s steps(2,start) 2.6s infinite}
+    @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+</defs>
+<rect width="1200" height="215" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="215" rx="14" fill="url(#grid)"/>
+<rect x="0" y="0" width="1200" height="40" rx="14" fill="#192631"/>
+<rect x="0" y="26" width="1200" height="14" fill="#192631"/>
+<path d="M0 40H1200" stroke="#304451"/>
+<circle cx="27" cy="20" r="6" fill="#ff6b6b"/><circle cx="50" cy="20" r="6" fill="#ffd166"/><circle cx="73" cy="20" r="6" fill="#06d6a0"/>
+<text x="100" y="25" font-size="13" class="muted">kurtuzl@developer: ~/education</text>
+
+<text x="40" y="80" font-size="16" class="teal" clip-path="url(#cmd)">$ cat education.txt</text>
+
+<g class="row r1"><text x="40" y="115" font-size="16"><tspan class="muted">degree</tspan><tspan x="160" class="white" font-weight="700">Bachelor of Science in Information Technology</tspan></text></g>
+<g class="row r2"><text x="40" y="143" font-size="16"><tspan class="muted">focus</tspan><tspan x="160" class="teal">Web &amp; Mobile Application Development</tspan></text></g>
+<g class="row r3"><text x="40" y="171" font-size="16"><tspan class="muted">school</tspan><tspan x="160" class="white">Manuel S. Enverga University Foundation</tspan></text></g>
+
+<g class="row r4"><text x="40" y="199" font-size="16" class="teal">$</text></g>
+<rect class="cursor" x="58" y="185" width="9" height="18" rx="1" fill="#64d8c9" opacity="0"/>
+</svg>
