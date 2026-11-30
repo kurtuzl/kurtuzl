@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="688" viewBox="0 0 1200 688" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="776" viewBox="0 0 1200 776" role="img" aria-labelledby="title desc">
 <title id="title">Projects</title>
-<desc id="desc">Sow2Track: Web and mobile application for sow gestation tracking, designed for small-scale pig farmers. Built with React, TypeScript, Tailwind CSS, Flutter, Node.js, Express.js, PostgreSQL, Firebase. Notara: A notes application for creating and managing notes. Built with Laravel, PHP, MySQL, Tailwind CSS, React Native, Expo, SQLite. Hati-Hati: iPhone app for splitting bills with friends and tracking who has paid. Built with Swift, SwiftUI, Firebase. SaveBite: Mobile app that tracks food before it expires, suggests recipes, and helps share extra food. Built with React Native, Expo, SQLite, Supabase. SpendX: Budget tracker web app for logging allowance and expenses, with a spending chart by category. Built with React, Node.js, Express.js, MongoDB, Chart.js. Fake API Store: Online store website that loads its products live from the Fake Store API. Built with HTML, CSS, JavaScript.</desc>
+<desc id="desc">Sow2Track: Web and mobile application for sow gestation tracking, designed for small-scale pig farmers. Built with React, TypeScript, Tailwind CSS, Flutter, Node.js, Express.js, PostgreSQL, Firebase. Notara Web: A notes web application for creating and managing notes. Built with Laravel, PHP, MySQL, Tailwind CSS. Notara Mobile: A notes mobile app for Android and iPhone that works offline, with notes saved on the phone. Built with React Native, Expo, SQLite. Hati-Hati: iPhone app for splitting bills with friends and tracking who has paid. Built with Swift, SwiftUI, Firebase. SaveBite: Mobile app that tracks food before it expires, suggests recipes, and helps share extra food. Built with React Native, Expo, SQLite, Supabase. SpendX: Budget tracker web app for logging allowance and expenses, with a spending chart by category. Built with React, Node.js, Express.js, MongoDB, Chart.js. Fake API Store: Online store website that loads its products live from the Fake Store API. Built with HTML, CSS, JavaScript.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#111d27"/></linearGradient>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#48cfc0"/><stop offset="1" stop-color="#79e0c7"/></linearGradient>
@@ -21,8 +21,8 @@
     @keyframes pulse{50%{opacity:.25}}
   </style>
 </defs>
-<rect width="1200" height="688" rx="14" fill="url(#bg)"/>
-<rect width="1200" height="688" rx="14" fill="url(#grid)"/>
+<rect width="1200" height="776" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="776" rx="14" fill="url(#grid)"/>
 <rect x="0" y="0" width="1200" height="40" rx="14" fill="#192631"/>
 <rect x="0" y="26" width="1200" height="14" fill="#192631"/>
 <path d="M0 40H1200" stroke="#304451"/>
@@ -55,78 +55,88 @@
   <path d="M40 222H1160" stroke="#304451" stroke-dasharray="4 6"/>
 </g>
 
-<!-- Notara -->
+<!-- Notara Web -->
 <g class="show" style="animation-delay:1.9s">
   <circle class="pulse" cx="46" cy="261" r="4" fill="#ffd166" style="animation-delay:0.35s"/>
-  <text x="60" y="266" font-size="17" font-weight="700" class="white">Notara</text>
-  <text x="250" y="266" font-size="15" class="white">A notes application for creating and managing notes.</text>
+  <text x="60" y="266" font-size="17" font-weight="700" class="white">Notara Web</text>
+  <text x="250" y="266" font-size="15" class="white">A notes web application for creating and managing notes.</text>
   <g class="chip" font-size="13">
-    <rect x="760" y="234" width="78" height="24" rx="12"/><text x="799" y="250" text-anchor="middle">Laravel</text>
-    <rect x="846" y="234" width="49" height="24" rx="12"/><text x="870.5" y="250" text-anchor="middle">PHP</text>
-    <rect x="903" y="234" width="63" height="24" rx="12"/><text x="934.5" y="250" text-anchor="middle">MySQL</text>
-    <rect x="974" y="234" width="113" height="24" rx="12"/><text x="1030.5" y="250" text-anchor="middle">Tailwind CSS</text>
-    <rect x="760" y="264" width="113" height="24" rx="12"/><text x="816.5" y="280" text-anchor="middle">React Native</text>
-    <rect x="881" y="264" width="56" height="24" rx="12"/><text x="909" y="280" text-anchor="middle">Expo</text>
-    <rect x="945" y="264" width="70" height="24" rx="12"/><text x="980" y="280" text-anchor="middle">SQLite</text>
+    <rect x="760" y="249" width="78" height="24" rx="12"/><text x="799" y="265" text-anchor="middle">Laravel</text>
+    <rect x="846" y="249" width="49" height="24" rx="12"/><text x="870.5" y="265" text-anchor="middle">PHP</text>
+    <rect x="903" y="249" width="63" height="24" rx="12"/><text x="934.5" y="265" text-anchor="middle">MySQL</text>
+    <rect x="974" y="249" width="113" height="24" rx="12"/><text x="1030.5" y="265" text-anchor="middle">Tailwind CSS</text>
   </g>
   <path d="M40 310H1160" stroke="#304451" stroke-dasharray="4 6"/>
 </g>
 
-<!-- Hati-Hati -->
+<!-- Notara Mobile -->
 <g class="show" style="animation-delay:2.3s">
-  <circle class="pulse" cx="46" cy="349" r="4" fill="#06d6a0" style="animation-delay:0.70s"/>
-  <text x="60" y="354" font-size="17" font-weight="700" class="white">Hati-Hati</text>
-  <text font-size="15" class="white"><tspan x="250" y="344">iPhone app for splitting bills with friends</tspan><tspan x="250" y="366">and tracking who has paid.</tspan></text>
+  <circle class="pulse" cx="46" cy="349" r="4" fill="#ffd166" style="animation-delay:0.70s"/>
+  <text x="60" y="354" font-size="17" font-weight="700" class="white">Notara Mobile</text>
+  <text font-size="15" class="white"><tspan x="250" y="344">A notes mobile app for Android and iPhone that</tspan><tspan x="250" y="366">works offline, with notes saved on the phone.</tspan></text>
   <g class="chip" font-size="13">
-    <rect x="760" y="337" width="63" height="24" rx="12"/><text x="791.5" y="353" text-anchor="middle">Swift</text>
-    <rect x="831" y="337" width="78" height="24" rx="12"/><text x="870" y="353" text-anchor="middle">SwiftUI</text>
-    <rect x="917" y="337" width="85" height="24" rx="12"/><text x="959.5" y="353" text-anchor="middle">Firebase</text>
+    <rect x="760" y="337" width="113" height="24" rx="12"/><text x="816.5" y="353" text-anchor="middle">React Native</text>
+    <rect x="881" y="337" width="56" height="24" rx="12"/><text x="909" y="353" text-anchor="middle">Expo</text>
+    <rect x="945" y="337" width="70" height="24" rx="12"/><text x="980" y="353" text-anchor="middle">SQLite</text>
   </g>
   <path d="M40 398H1160" stroke="#304451" stroke-dasharray="4 6"/>
 </g>
 
-<!-- SaveBite -->
+<!-- Hati-Hati -->
 <g class="show" style="animation-delay:2.7s">
-  <circle class="pulse" cx="46" cy="437" r="4" fill="#79e0c7" style="animation-delay:1.05s"/>
-  <text x="60" y="442" font-size="17" font-weight="700" class="white">SaveBite</text>
-  <text font-size="15" class="white"><tspan x="250" y="432">Mobile app that tracks food before it expires,</tspan><tspan x="250" y="454">suggests recipes, and helps share extra food.</tspan></text>
+  <circle class="pulse" cx="46" cy="437" r="4" fill="#06d6a0" style="animation-delay:1.05s"/>
+  <text x="60" y="442" font-size="17" font-weight="700" class="white">Hati-Hati</text>
+  <text font-size="15" class="white"><tspan x="250" y="432">iPhone app for splitting bills with friends</tspan><tspan x="250" y="454">and tracking who has paid.</tspan></text>
   <g class="chip" font-size="13">
-    <rect x="760" y="425" width="113" height="24" rx="12"/><text x="816.5" y="441" text-anchor="middle">React Native</text>
-    <rect x="881" y="425" width="56" height="24" rx="12"/><text x="909" y="441" text-anchor="middle">Expo</text>
-    <rect x="945" y="425" width="70" height="24" rx="12"/><text x="980" y="441" text-anchor="middle">SQLite</text>
-    <rect x="1023" y="425" width="85" height="24" rx="12"/><text x="1065.5" y="441" text-anchor="middle">Supabase</text>
+    <rect x="760" y="425" width="63" height="24" rx="12"/><text x="791.5" y="441" text-anchor="middle">Swift</text>
+    <rect x="831" y="425" width="78" height="24" rx="12"/><text x="870" y="441" text-anchor="middle">SwiftUI</text>
+    <rect x="917" y="425" width="85" height="24" rx="12"/><text x="959.5" y="441" text-anchor="middle">Firebase</text>
   </g>
   <path d="M40 486H1160" stroke="#304451" stroke-dasharray="4 6"/>
 </g>
 
-<!-- SpendX -->
+<!-- SaveBite -->
 <g class="show" style="animation-delay:3.1s">
-  <circle class="pulse" cx="46" cy="525" r="4" fill="#ff6b6b" style="animation-delay:1.40s"/>
-  <text x="60" y="530" font-size="17" font-weight="700" class="white">SpendX</text>
-  <text font-size="15" class="white"><tspan x="250" y="520">Budget tracker web app for logging allowance</tspan><tspan x="250" y="542">and expenses, with a spending chart by category.</tspan></text>
+  <circle class="pulse" cx="46" cy="525" r="4" fill="#79e0c7" style="animation-delay:1.40s"/>
+  <text x="60" y="530" font-size="17" font-weight="700" class="white">SaveBite</text>
+  <text font-size="15" class="white"><tspan x="250" y="520">Mobile app that tracks food before it expires,</tspan><tspan x="250" y="542">suggests recipes, and helps share extra food.</tspan></text>
   <g class="chip" font-size="13">
-    <rect x="760" y="498" width="63" height="24" rx="12"/><text x="791.5" y="514" text-anchor="middle">React</text>
-    <rect x="831" y="498" width="78" height="24" rx="12"/><text x="870" y="514" text-anchor="middle">Node.js</text>
-    <rect x="917" y="498" width="99" height="24" rx="12"/><text x="966.5" y="514" text-anchor="middle">Express.js</text>
-    <rect x="1024" y="498" width="78" height="24" rx="12"/><text x="1063" y="514" text-anchor="middle">MongoDB</text>
-    <rect x="760" y="528" width="85" height="24" rx="12"/><text x="802.5" y="544" text-anchor="middle">Chart.js</text>
+    <rect x="760" y="513" width="113" height="24" rx="12"/><text x="816.5" y="529" text-anchor="middle">React Native</text>
+    <rect x="881" y="513" width="56" height="24" rx="12"/><text x="909" y="529" text-anchor="middle">Expo</text>
+    <rect x="945" y="513" width="70" height="24" rx="12"/><text x="980" y="529" text-anchor="middle">SQLite</text>
+    <rect x="1023" y="513" width="85" height="24" rx="12"/><text x="1065.5" y="529" text-anchor="middle">Supabase</text>
   </g>
   <path d="M40 574H1160" stroke="#304451" stroke-dasharray="4 6"/>
 </g>
 
-<!-- Fake API Store -->
+<!-- SpendX -->
 <g class="show" style="animation-delay:3.5s">
-  <circle class="pulse" cx="46" cy="613" r="4" fill="#ffd166" style="animation-delay:1.75s"/>
-  <text x="60" y="618" font-size="17" font-weight="700" class="white">Fake API Store</text>
-  <text font-size="15" class="white"><tspan x="250" y="608">Online store website that loads its products</tspan><tspan x="250" y="630">live from the Fake Store API.</tspan></text>
+  <circle class="pulse" cx="46" cy="613" r="4" fill="#ff6b6b" style="animation-delay:1.75s"/>
+  <text x="60" y="618" font-size="17" font-weight="700" class="white">SpendX</text>
+  <text font-size="15" class="white"><tspan x="250" y="608">Budget tracker web app for logging allowance</tspan><tspan x="250" y="630">and expenses, with a spending chart by category.</tspan></text>
   <g class="chip" font-size="13">
-    <rect x="760" y="601" width="56" height="24" rx="12"/><text x="788" y="617" text-anchor="middle">HTML</text>
-    <rect x="824" y="601" width="49" height="24" rx="12"/><text x="848.5" y="617" text-anchor="middle">CSS</text>
-    <rect x="881" y="601" width="99" height="24" rx="12"/><text x="930.5" y="617" text-anchor="middle">JavaScript</text>
+    <rect x="760" y="586" width="63" height="24" rx="12"/><text x="791.5" y="602" text-anchor="middle">React</text>
+    <rect x="831" y="586" width="78" height="24" rx="12"/><text x="870" y="602" text-anchor="middle">Node.js</text>
+    <rect x="917" y="586" width="99" height="24" rx="12"/><text x="966.5" y="602" text-anchor="middle">Express.js</text>
+    <rect x="1024" y="586" width="78" height="24" rx="12"/><text x="1063" y="602" text-anchor="middle">MongoDB</text>
+    <rect x="760" y="616" width="85" height="24" rx="12"/><text x="802.5" y="632" text-anchor="middle">Chart.js</text>
+  </g>
+  <path d="M40 662H1160" stroke="#304451" stroke-dasharray="4 6"/>
+</g>
+
+<!-- Fake API Store -->
+<g class="show" style="animation-delay:3.9s">
+  <circle class="pulse" cx="46" cy="701" r="4" fill="#ffd166" style="animation-delay:2.10s"/>
+  <text x="60" y="706" font-size="17" font-weight="700" class="white">Fake API Store</text>
+  <text font-size="15" class="white"><tspan x="250" y="696">Online store website that loads its products</tspan><tspan x="250" y="718">live from the Fake Store API.</tspan></text>
+  <g class="chip" font-size="13">
+    <rect x="760" y="689" width="56" height="24" rx="12"/><text x="788" y="705" text-anchor="middle">HTML</text>
+    <rect x="824" y="689" width="49" height="24" rx="12"/><text x="848.5" y="705" text-anchor="middle">CSS</text>
+    <rect x="881" y="689" width="99" height="24" rx="12"/><text x="930.5" y="705" text-anchor="middle">JavaScript</text>
   </g>
 </g>
 
 <!-- LED lights running around the border -->
-<rect x="1" y="1" width="1198" height="686" rx="14" fill="none" stroke="#64d8c9" stroke-width="3" pathLength="1000" stroke-dasharray="70 430" filter="url(#glow)" class="led" opacity=".8"/>
-<rect x="1" y="1" width="1198" height="686" rx="14" fill="none" stroke="url(#accent)" stroke-width="2" pathLength="1000" stroke-dasharray="70 430" stroke-linecap="round" class="led"/>
+<rect x="1" y="1" width="1198" height="774" rx="14" fill="none" stroke="#64d8c9" stroke-width="3" pathLength="1000" stroke-dasharray="70 430" filter="url(#glow)" class="led" opacity=".8"/>
+<rect x="1" y="1" width="1198" height="774" rx="14" fill="none" stroke="url(#accent)" stroke-width="2" pathLength="1000" stroke-dasharray="70 430" stroke-linecap="round" class="led"/>
 </svg>
