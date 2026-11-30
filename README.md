@@ -71,10 +71,9 @@
 
 ## Projects
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| **Sow2Track** | Web and mobile application for sow gestation tracking, designed for small-scale pig farmers. | React · Flutter · Node.js · Express.js · PostgreSQL |
-| **Notara** | A notes application for creating and managing notes. | To be added |
+<p align="center">
+  <img src="projects.svg" alt="Sow2Track: web and mobile application for sow gestation tracking, designed for small-scale pig farmers (React, Flutter, Node.js, Express.js, PostgreSQL). Notara: a notes application for creating and managing notes (tech stack to be added)." width="100%">
+</p>
 
 <p align="center">
   <img src="bottom-banner.svg" alt="Build, Test, Improve" width="100%">
