@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
 <title id="title">Build, Test, Improve</title>
-<desc id="desc">The bottom of a terminal window: a build command runs, a progress line fills, and it prints: always learning, always building. A status bar sits along the bottom edge.</desc>
+<desc id="desc">The bottom of a terminal window: a build command runs, a progress line fills, and it prints: keep learning, keep growing. A status bar sits along the bottom edge.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#111d27"/></linearGradient>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#48cfc0"/><stop offset="1" stop-color="#79e0c7"/></linearGradient>
@@ -34,7 +34,7 @@
 </g>
 
 <!-- Bottom right: the result -->
-<text x="1140" y="140" text-anchor="end" font-size="15" class="teal show s2">&gt; always learning, always building <tspan class="caret">█</tspan></text>
+<text x="1140" y="140" text-anchor="end" font-size="15" class="teal show s2">&gt; keep learning, keep growing <tspan class="caret">█</tspan></text>
 
 <!-- Status bar: mirror of the top banner's title bar, flipped to the bottom edge -->
 <rect x="0" y="160" width="1200" height="40" rx="14" fill="#192631"/>
