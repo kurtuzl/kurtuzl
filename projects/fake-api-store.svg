@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-label="Fake API Store: Online store website that loads its products live from the Fake Store API. (HTML, CSS, JavaScript)">
+<defs>
+  <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="-662" x2="1200" y2="114"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#111d27"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" y="-662"><path d="M32 0H0V32" fill="none" stroke="#1e303b" stroke-width="1" opacity=".45"/></pattern>
+  <clipPath id="card"><path d="M0 0  H1200  V88  H0  Z"/></clipPath>
+  <clipPath id="cmd"><rect x="40" y="60" height="30" width="0"><animate attributeName="width" from="0" to="200" begin="0.3s" dur="0.7s" fill="freeze"/></rect></clipPath>
+  <style>
+    text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .muted{fill:#9aabb8}.white{fill:#f2f6f8}.teal{fill:#64d8c9}
+    .show{opacity:0;animation:in .5s ease-out forwards}
+    .chip rect{fill:#101b24;stroke:#38515e}
+    .chip text{fill:#64d8c9}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    .edge{animation:edge 4s ease-in-out infinite}
+    @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+    @keyframes pulse{50%{opacity:.25}}
+    @keyframes edge{50%{opacity:.35}}
+  </style>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="88" fill="url(#bg)"/>
+<rect width="1200" height="88" fill="url(#grid)"/>
+<g class="show" style="animation-delay:3.9s">
+  <circle class="pulse" cx="46" cy="39" r="4" fill="#ffd166" style="animation-delay:2.10s"/>
+  <text x="60" y="44" font-size="17" font-weight="700" class="white">Fake API Store</text>
+  <text x="198.9" y="44" font-size="15" class="teal">↗</text>
+  <text font-size="15" class="white"><tspan x="250" y="34">Online store website that loads its products</tspan><tspan x="250" y="56">live from the Fake Store API.</tspan></text>
+  <g class="chip" font-size="13">
+    <rect x="760" y="27" width="56" height="24" rx="12"/><text x="788" y="43" text-anchor="middle">HTML</text>
+    <rect x="824" y="27" width="49" height="24" rx="12"/><text x="848.5" y="43" text-anchor="middle">CSS</text>
+    <rect x="881" y="27" width="99" height="24" rx="12"/><text x="930.5" y="43" text-anchor="middle">JavaScript</text>
+  </g>
+</g>
+</g>
+<path d="M1 0V88M1199 0V88" stroke="#64d8c9" stroke-width="2" opacity=".55" class="edge"/>
+</svg>

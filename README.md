@@ -72,8 +72,17 @@
 ## Projects
 
 <p align="center">
-  <img src="projects.svg" alt="Sow2Track: web and mobile application for sow gestation tracking, designed for pig farm owners and caretakers (React, TypeScript, Tailwind CSS, Flutter, Node.js, Express.js, PostgreSQL, Firebase). Notara Web: a notes web application for creating and managing notes (Laravel, PHP, MySQL, Tailwind CSS). Notara Mobile: a notes mobile app for Android and iPhone that works offline, with notes saved on the phone (React Native, Expo, SQLite). Hati-Hati: iPhone app for splitting bills with friends and tracking who has paid (Swift, SwiftUI, Firebase). SaveBite: mobile app that tracks food before it expires, suggests recipes, and helps share extra food (React Native, Expo, SQLite, Supabase). SpendX: budget tracker web app for logging allowance and expenses, with a spending chart by category (React, Node.js, Express.js, MongoDB, Chart.js). Fake API Store: online store website that loads its products live from the Fake Store API (HTML, CSS, JavaScript)." width="100%">
+<img align="left" src="projects/top.svg" alt="Projects" width="100%">
+<a href="https://github.com/kurtuzl/Sow2Track"><img align="left" src="projects/sow2track.svg" alt="Sow2Track: Web and mobile application for sow gestation tracking, designed for pig farm owners and caretakers. (React, TypeScript, Tailwind CSS, Flutter, Node.js, Express.js, PostgreSQL, Firebase)" width="100%"></a>
+<a href="https://github.com/kurtuzl/NotaraWeb"><img align="left" src="projects/notara-web.svg" alt="Notara Web: A notes web application for creating and managing notes. (Laravel, PHP, MySQL, Tailwind CSS)" width="100%"></a>
+<a href="https://github.com/kurtuzl/NotaraMobile"><img align="left" src="projects/notara-mobile.svg" alt="Notara Mobile: A notes mobile app for Android and iPhone that works offline, with notes saved on the phone. (React Native, Expo, SQLite)" width="100%"></a>
+<a href="https://github.com/kurtuzl/HatiHati"><img align="left" src="projects/hati-hati.svg" alt="Hati-Hati: iPhone app for splitting bills with friends and tracking who has paid. (Swift, SwiftUI, Firebase)" width="100%"></a>
+<a href="https://github.com/kurtuzl/SaveBite"><img align="left" src="projects/savebite.svg" alt="SaveBite: Mobile app that tracks food before it expires, suggests recipes, and helps share extra food. (React Native, Expo, SQLite, Supabase)" width="100%"></a>
+<a href="https://github.com/kurtuzl/budget-expense-tracker"><img align="left" src="projects/spendx.svg" alt="SpendX: Budget tracker web app for logging allowance and expenses, with a spending chart by category. (React, Node.js, Express.js, MongoDB, Chart.js)" width="100%"></a>
+<a href="https://github.com/kurtuzl/Fake-Api-Store-Project"><img align="left" src="projects/fake-api-store.svg" alt="Fake API Store: Online store website that loads its products live from the Fake Store API. (HTML, CSS, JavaScript)" width="100%"></a>
+<img align="left" src="projects/bottom.svg" alt="" width="100%">
 </p>
+<br clear="all">
 
 <p align="center">
   <img src="bottom-banner.svg" alt="Build, Test, Improve" width="100%">

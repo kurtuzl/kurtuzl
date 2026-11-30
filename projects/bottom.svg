@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="26" viewBox="0 0 1200 26" role="img">
+<defs>
+  <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="-750" x2="1200" y2="26"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#111d27"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" y="-750"><path d="M32 0H0V32" fill="none" stroke="#1e303b" stroke-width="1" opacity=".45"/></pattern>
+  <clipPath id="card"><path d="M0 0  H1200  V12 Q1200 26 1186 26 H14 Q0 26 0 12 Z"/></clipPath>
+  <clipPath id="cmd"><rect x="40" y="60" height="30" width="0"><animate attributeName="width" from="0" to="200" begin="0.3s" dur="0.7s" fill="freeze"/></rect></clipPath>
+  <style>
+    text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .muted{fill:#9aabb8}.white{fill:#f2f6f8}.teal{fill:#64d8c9}
+    .show{opacity:0;animation:in .5s ease-out forwards}
+    .chip rect{fill:#101b24;stroke:#38515e}
+    .chip text{fill:#64d8c9}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    .edge{animation:edge 4s ease-in-out infinite}
+    @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+    @keyframes pulse{50%{opacity:.25}}
+    @keyframes edge{50%{opacity:.35}}
+  </style>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="26" fill="url(#bg)"/>
+<rect width="1200" height="26" fill="url(#grid)"/>
+
+</g>
+<path d="M1 0V12M1199 0V12" stroke="#64d8c9" stroke-width="2" opacity=".55" class="edge"/><path d="M1 12 Q1 25 14 25 H1186 Q1199 25 1199 12" fill="none" stroke="#64d8c9" stroke-width="2" opacity=".55" class="edge"/>
+</svg>
