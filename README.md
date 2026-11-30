@@ -72,7 +72,7 @@
 ## Projects
 
 <p align="center">
-  <img src="projects.svg" alt="Sow2Track: web and mobile application for sow gestation tracking, designed for small-scale pig farmers (React, Flutter, Node.js, Express.js, PostgreSQL). Notara: a notes application for creating and managing notes (tech stack to be added)." width="100%">
+  <img src="projects.svg" alt="Sow2Track: web and mobile application for sow gestation tracking, designed for small-scale pig farmers (React, TypeScript, Tailwind CSS, Flutter, Node.js, Express.js, PostgreSQL, Firebase). Notara: a notes application for creating and managing notes (Laravel, PHP, MySQL, Tailwind CSS, React Native, Expo, SQLite). Hati-Hati: iPhone app for splitting bills with friends and tracking who has paid (Swift, SwiftUI, Firebase). SaveBite: mobile app that tracks food before it expires, suggests recipes, and helps share extra food (React Native, Expo, SQLite, Supabase). SpendX: budget tracker web app for logging allowance and expenses, with a spending chart by category (React, Node.js, Express.js, MongoDB, Chart.js). Fake API Store: online store website that loads its products live from the Fake Store API (HTML, CSS, JavaScript)." width="100%">
 </p>
 
 <p align="center">
