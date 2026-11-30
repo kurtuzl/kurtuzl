@@ -5,7 +5,7 @@
 ## About Me
 
 <p align="center">
-  <img src="about-me.svg" alt="I'm a Web and Mobile Developer who enjoys turning ideas into practical applications. I like exploring technologies, solving problems, and continuously improving my development skills." width="100%">
+  <img src="about-me.svg" alt="BSIT student specializing in Web and Mobile Development at MSEUF. I build web and mobile applications based on what users actually need. I'm always learning and looking for ways to grow as a developer." width="100%">
 </p>
 
 ## Connect with Me

@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="235" viewBox="0 0 1200 235" role="img" aria-labelledby="title desc">
 <title id="title">About Me</title>
-<desc id="desc">I'm a Web and Mobile Developer who enjoys turning ideas into practical applications. I like exploring technologies, solving problems, and continuously improving my development skills.</desc>
+<desc id="desc">BSIT student specializing in Web and Mobile Development at MSEUF. I build web and mobile applications based on what users actually need. I'm always learning and looking for ways to grow as a developer.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1118"/><stop offset="1" stop-color="#111d27"/></linearGradient>
   <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1e303b" stroke-width="1" opacity=".45"/></pattern>
   <!-- Each line is revealed left to right, one after another, like it is being typed -->
   <clipPath id="l1"><rect x="40" y="60" height="30" width="0"><animate attributeName="width" from="0" to="160" begin="0.3s" dur="0.6s" fill="freeze"/></rect></clipPath>
-  <clipPath id="l2"><rect x="40" y="95" height="30" width="0"><animate attributeName="width" from="0" to="830" begin="1.2s" dur="2.4s" fill="freeze"/></rect></clipPath>
-  <clipPath id="l3"><rect x="40" y="125" height="30" width="0"><animate attributeName="width" from="0" to="990" begin="3.7s" dur="2.8s" fill="freeze"/></rect></clipPath>
+  <clipPath id="l2"><rect x="40" y="95" height="28" width="0"><animate attributeName="width" from="0" to="680" begin="1.1s" dur="1.9s" fill="freeze"/></rect></clipPath>
+  <clipPath id="l3"><rect x="40" y="125" height="28" width="0"><animate attributeName="width" from="0" to="730" begin="3.2s" dur="2s" fill="freeze"/></rect></clipPath>
+  <clipPath id="l4"><rect x="40" y="155" height="28" width="0"><animate attributeName="width" from="0" to="670" begin="5.4s" dur="1.9s" fill="freeze"/></rect></clipPath>
   <style>
     text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
     .muted{fill:#9aabb8}.white{fill:#f2f6f8}.teal{fill:#64d8c9}
@@ -15,8 +16,8 @@
     @keyframes blink{50%{opacity:0}}
   </style>
 </defs>
-<rect width="1200" height="210" rx="14" fill="url(#bg)"/>
-<rect width="1200" height="210" rx="14" fill="url(#grid)"/>
+<rect width="1200" height="235" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="235" rx="14" fill="url(#grid)"/>
 <rect x="0" y="0" width="1200" height="40" rx="14" fill="#192631"/>
 <rect x="0" y="26" width="1200" height="14" fill="#192631"/>
 <path d="M0 40H1200" stroke="#304451"/>
@@ -24,12 +25,13 @@
 <text x="100" y="25" font-size="13" class="muted">kurtuzl@developer: ~/about</text>
 
 <text x="40" y="80" font-size="16" class="teal" clip-path="url(#l1)">$ cat about.txt</text>
-<text x="40" y="115" font-size="16" class="white" clip-path="url(#l2)">I'm a Web and Mobile Developer who enjoys turning ideas into practical applications.</text>
-<text x="40" y="145" font-size="16" class="white" clip-path="url(#l3)">I like exploring technologies, solving problems, and continuously improving my development skills.</text>
+<text x="40" y="114" font-size="16" class="white" clip-path="url(#l2)">BSIT student specializing in Web and Mobile Development at MSEUF.</text>
+<text x="40" y="144" font-size="16" class="white" clip-path="url(#l3)">I build web and mobile applications based on what users actually need.</text>
+<text x="40" y="174" font-size="16" class="white" clip-path="url(#l4)">I'm always learning and looking for ways to grow as a developer.</text>
 
 <g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="6.6s" dur="0.01s" fill="freeze"/>
-  <text x="40" y="183" font-size="16" class="teal">$</text>
-  <rect class="cursor" x="58" y="169" width="9" height="18" rx="1" fill="#64d8c9"/>
+  <animate attributeName="opacity" from="0" to="1" begin="7.4s" dur="0.01s" fill="freeze"/>
+  <text x="40" y="210" font-size="16" class="teal">$</text>
+  <rect class="cursor" x="58" y="196" width="9" height="18" rx="1" fill="#64d8c9"/>
 </g>
 </svg>
