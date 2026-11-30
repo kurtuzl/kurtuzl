@@ -19,9 +19,10 @@ I'm a Web and Mobile Developer who enjoys turning ideas into practical applicati
 
 ## Education
 
-**Bachelor of Science in Information Technology**  
-Web and Mobile Application Development  
-Manuel S. Enverga University Foundation
+🎓 **Bachelor of Science in Information Technology**  
+🏫 Manuel S. Enverga University Foundation
+
+![Specialization](https://img.shields.io/badge/Specialization-Web%20%26%20Mobile%20App%20Development-0A66C2?style=flat-square)
 
 ## Skills & Tech Stack
 
