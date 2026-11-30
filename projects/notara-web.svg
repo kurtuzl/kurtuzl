@@ -23,7 +23,7 @@
 <g class="show" style="animation-delay:1.9s">
   <circle class="pulse" cx="46" cy="39" r="4" fill="#ffd166" style="animation-delay:0.35s"/>
   <text x="60" y="44" font-size="17" font-weight="700" class="white">Notara Web</text>
-  <text x="161.5" y="44" font-size="15" class="teal">↗</text>
+  <text x="161.5" y="46" font-size="24" font-weight="700" class="teal">↗</text>
   <text x="250" y="44" font-size="15" class="white">A notes web application for creating and managing notes.</text>
   <g class="chip" font-size="13">
     <rect x="760" y="27" width="78" height="24" rx="12"/><text x="799" y="43" text-anchor="middle">Laravel</text>

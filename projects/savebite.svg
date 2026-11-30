@@ -23,7 +23,7 @@
 <g class="show" style="animation-delay:3.1s">
   <circle class="pulse" cx="46" cy="39" r="4" fill="#79e0c7" style="animation-delay:1.40s"/>
   <text x="60" y="44" font-size="17" font-weight="700" class="white">SaveBite</text>
-  <text x="142.8" y="44" font-size="15" class="teal">↗</text>
+  <text x="142.8" y="46" font-size="24" font-weight="700" class="teal">↗</text>
   <text font-size="15" class="white"><tspan x="250" y="34">Mobile app that tracks food before it expires,</tspan><tspan x="250" y="56">suggests recipes, and helps share extra food.</tspan></text>
   <g class="chip" font-size="13">
     <rect x="760" y="27" width="113" height="24" rx="12"/><text x="816.5" y="43" text-anchor="middle">React Native</text>
