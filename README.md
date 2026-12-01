@@ -95,6 +95,58 @@
 <img align="left" src="projects/bottom.svg" alt="" width="100%">
 </p>
 <br clear="all">
+
+## Certificates
+
+<p align="center">
+  <img src="certificates.svg" alt="Slideshow of 27 certificates grouped into Web Development, Mobile Development, and Others" width="100%">
+</p>
+
+<details>
+<summary><b>Web Development (8)</b></summary>
+
+- [MERN Stack Front To Back: Full Stack React, Redux & Node.js](https://coursera.org/verify/specialization/HGXXZHWLUVWD) · Packt · Specialization
+- [Frontend Development with React](https://coursera.org/verify/4F7V2G3F8GG8) · Packt
+- [Advanced Frontend Development and Deployment](https://coursera.org/verify/LO9XU8H5SZFU) · Packt
+- [Backend Development and API Creation](https://coursera.org/verify/3OZKK30HJUYT) · Packt
+- [Introduction to Front-End Development](https://coursera.org/verify/VUXQ5BNWLU76) · Meta
+- [Django Web Framework](https://coursera.org/verify/B5JPRFBF7PJ3) · Meta
+- [Laravel From Scratch](https://coursera.org/verify/KGJCVJUH65N1) · Packt
+- [Database Structures and Management with MySQL](https://coursera.org/verify/R6ARC3D6IM1Q) · Meta
+
+</details>
+
+<details>
+<summary><b>Mobile Development (5)</b></summary>
+
+- [React Native](https://coursera.org/verify/2G811GWT1V2M) · Meta
+- [Flutter and Dart: Developing iOS, Android, and Mobile Apps](https://coursera.org/verify/8I2UBDWX1L2J) · IBM
+- [Create the User Interface with SwiftUI](https://coursera.org/verify/8XB1YNHR36AJ) · Meta
+- [Advanced Programming in Swift](https://coursera.org/verify/42KZV8QNC638) · Meta
+- [Working with Data in iOS](https://coursera.org/verify/1WM0RDZSB3LS) · Meta
+
+</details>
+
+<details>
+<summary><b>Others (14)</b></summary>
+
+- [An Introduction to Programming the Internet of Things (IoT)](https://coursera.org/verify/specialization/ZG48OCL34K68) · UC Irvine · Specialization
+- [Introduction to the Internet of Things and Embedded Systems](https://coursera.org/verify/NCAMK6GQW1V2) · UC Irvine
+- [The Arduino Platform and C Programming](https://coursera.org/verify/GRA440G9APZH) · UC Irvine
+- [Interfacing with the Arduino](https://coursera.org/verify/SLO6BICTGRNN) · UC Irvine
+- [The Raspberry Pi Platform and Python Programming for the Raspberry Pi](https://coursera.org/verify/3CK0F50FXSPA) · UC Irvine
+- [Interfacing with the Raspberry Pi](https://coursera.org/verify/YWG8TYIKNK6U) · UC Irvine
+- [Programming for the Internet of Things Project](https://coursera.org/verify/A7EV8TAS89AI) · UC Irvine
+- [Introduction to Object-Oriented Programming with Java](https://coursera.org/verify/8LSPSDB2QXRU) · LearnQuest
+- [Hands-on Introduction to Linux Commands and Shell Scripting](https://coursera.org/verify/DOTADCC0SPPT) · IBM
+- [Tools of the Trade: Linux and SQL](https://coursera.org/verify/FMK6NR65W43P) · Google
+- [Linux Administration and Networking Essentials](https://coursera.org/verify/NG4E6PX1DJID) · Wiley
+- [Basics of Cisco Networking](https://coursera.org/verify/S92GYPBLWEEK) · LearnQuest
+- [Generative AI for Students: Ethics & Academic Integrity](https://coursera.org/verify/7ZKTR1CH1EMQ) · University of Glasgow
+- [Improve your productivity and performance with Canva](https://coursera.org/verify/E27MDKJBMVCU) · Coursera
+
+</details>
+
 <br>
 
 <p align="center">
