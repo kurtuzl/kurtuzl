@@ -98,5 +98,5 @@
 <br>
 
 <p align="center">
-  <img src="bottom-banner.svg" alt="Build, Test, Improve" width="100%">
+  <img src="bottom-banner.svg" alt="Keep learning, keep growing" width="100%">
 </p>
