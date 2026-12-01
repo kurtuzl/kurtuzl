@@ -85,7 +85,7 @@
 
 <p align="center">
 <img align="left" src="projects/top.svg" alt="Projects" width="100%">
-<a href="https://github.com/kurtuzl/Sow2Track"><img align="left" src="projects/sow2track.svg" alt="Sow2Track: Web and mobile application for sow gestation tracking, designed for pig farm owners and caretakers. (React, TypeScript, Tailwind CSS, Flutter, Node.js, Express.js, PostgreSQL, Firebase)" width="100%"></a>
+<a href="https://github.com/kurtuzl/Sow2Track"><img align="left" src="projects/sow2track.svg" alt="Sow2Track (Capstone Project): Web and mobile application for sow gestation tracking, designed for pig farm owners and caretakers. (React, TypeScript, Tailwind CSS, Flutter, Node.js, Express.js, PostgreSQL, Firebase)" width="100%"></a>
 <a href="https://github.com/kurtuzl/NotaraWeb"><img align="left" src="projects/notara-web.svg" alt="Notara Web: A notes web application for creating and managing notes. (Laravel, PHP, MySQL, Tailwind CSS)" width="100%"></a>
 <a href="https://github.com/kurtuzl/NotaraMobile"><img align="left" src="projects/notara-mobile.svg" alt="Notara Mobile: A notes mobile app for Android and iPhone that works offline, with notes saved on the phone. (React Native, Expo, SQLite)" width="100%"></a>
 <a href="https://github.com/kurtuzl/HatiHati"><img align="left" src="projects/hati-hati.svg" alt="Hati-Hati: iPhone app for splitting bills with friends and tracking who has paid. (Swift, SwiftUI, Firebase)" width="100%"></a>
